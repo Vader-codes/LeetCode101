@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0018-4sum/) | Medium |
 | [0031-next-permutation](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0031-next-permutation/) | Medium |
+| [0036-valid-sudoku](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0040-combination-sum-ii/) | Medium |
@@ -166,6 +167,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Easy/0013-roman-to-integer/) | Easy |
+| [0036-valid-sudoku](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0037-sudoku-solver/) | Hard |
 | [0041-first-missing-positive](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
@@ -485,6 +487,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0037-sudoku-solver/) | Hard |
 | [0048-rotate-image](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0054-spiral-matrix/) | Medium |
