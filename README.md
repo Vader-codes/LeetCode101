@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0502-ipo](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0502-ipo/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0503-next-greater-element-ii/) | Medium |
 | [0518-coin-change-ii](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0518-coin-change-ii/) | Medium |
+| [0605-can-place-flowers](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0611-valid-triangle-number](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0641-design-circular-deque](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0641-design-circular-deque/) | Medium |
@@ -354,6 +355,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0135-candy](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0135-candy/) | Hard |
 | [0376-wiggle-subsequence](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0376-wiggle-subsequence/) | Medium |
 | [0502-ipo](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0502-ipo/) | Hard |
+| [0605-can-place-flowers](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0611-valid-triangle-number](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Hard/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0646-maximum-length-of-pair-chain](https://github.com/Vader-codes/LeetCode101/tree/main/LeetCode/Medium/0646-maximum-length-of-pair-chain/) | Medium |
